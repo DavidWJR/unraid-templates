@@ -15,7 +15,7 @@ A free alternative to the premium and white-label plans of other ticket manageme
   <Category>Other:</Category>
   <WebUI>http://[IP]:[PORT:8169]</WebUI>
   <TemplateURL/>
-  <Icon>https://discordtickets.app/img/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/DavidWJR/unraid-templates/main/images/discord-tickets-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
